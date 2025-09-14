@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Book Catalog</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Book Catalog</h1>
+        <div id="books"></div>
+        <form id="bookForm" onsubmit="addBook(); return false;">
+            <label for="title">Title</label>
+            <input id="title" placeholder="Title" required>
+            <label for="author">Author</label>
+            <input id="author" placeholder="Author" required>
+            <button type="submit">Add Book</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
